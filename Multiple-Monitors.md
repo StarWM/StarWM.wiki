@@ -1,4 +1,4 @@
-StarWM handles multiple monitors quite well.
+StarWM handles multiple monitors.
 
 By default, you will have 10 workspaces to work with. 
 
